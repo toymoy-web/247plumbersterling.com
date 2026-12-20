@@ -186,6 +186,11 @@ p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
 @media (max-width: 570px) { .body-dispatch .body-dispatch-call { flex:1 1 100%; } }
 </style>
 <style id="batch9-layout-readback">.service-hero-early-call{display:none}@media(max-width:600px){.service-hero-early-call{display:block;margin:.55rem 0 .7rem}.service-hero-early-call a{display:inline-flex;align-items:center;min-height:44px;max-width:100%;box-sizing:border-box;padding:.5rem .9rem;border:2px solid white;border-radius:.5rem;background:#283946;color:white;font-weight:750;line-height:1.25;text-decoration:none}}@media(max-width:600px){main #body-dispatch{margin-inline:18px;max-inline-size:calc(100% - 36px);box-sizing:border-box}}@media(max-width:960px){button.hamburger:has(.nav-menu-lines){min-width:44px;min-height:44px;color:#232b39;position:relative} button.hamburger .nav-menu-lines{display:block!important;width:24px;height:2px;border-radius:2px;background:currentColor;position:absolute;inset:50% auto auto 50%;transform:translate(-50%,-50%);box-shadow:0 -7px 0 currentColor,0 7px 0 currentColor} button.hamburger:has(.nav-menu-lines)::before,button.hamburger:has(.nav-menu-lines)::after{content:none!important}}</style>
+<style id="early-dispatch-contained-layout">
+[data-dispatch-previous].sec {padding-block-end:0}
+[data-dispatch-next].sec {padding-block-start:clamp(1.25rem,2.1vw,1.8rem)}
+[data-dispatch-previous] #body-dispatch {max-inline-size:100%;margin-inline:0;margin-block:clamp(1.15rem,1.85vw,1.55rem) 0}
+</style>
 </head>
 <body>
 <a class="skip-link" href="#maincontent">Skip to content</a>
@@ -232,16 +237,18 @@ p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
 <div class="herocall"><div class="lbl">Need Testing Done?</div><div class="num">(703) 912-0567</div><a class="btn" href="tel:+17039120567">Call Now</a></div>
 </div></div>
 
-<section class="sec leadsmart-band"><div class="wrap">
+<section class="sec leadsmart-band" data-dispatch-previous><div class="wrap">
 <section class="leadsmart-intake" id="leadsmart-intake-c2" aria-labelledby="leadsmart-intake-c2-title">
 <h2 id="leadsmart-intake-c2-title">Commercial backflow testing and repair</h2>
 <p>Say if the business received a test notice, needs a failed assembly repaired or has a newly installed device ready for inspection. Share the location, assembly type if known and the listed deadline. Testing, repair and local submission or inspection can have separate requirements.</p>
 <p>Zurn and FEBCO are examples of backflow assembly brands. Share the name if known and whether this is periodic testing, a failed test or a repair call. The label does not establish the testing or filing requirements.</p>
 </section>
-</div></section>
 
 <section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="service"><div class="body-dispatch-copy"><strong class="body-dispatch-label">Want to talk through the plumbing problem?</strong><p class="body-dispatch-text">Tell us what is affected, when the problem started and the ZIP code for the job.</p></div><a class="body-dispatch-call" href="tel:+17039120567">Call (703) 912-0567</a></section>
-<section class="sec"><div class="wrap twocol">
+</div></section>
+
+
+<section class="sec" data-dispatch-next><div class="wrap twocol">
 <div>
 <div class="kick">Why It Matters</div><h2 class="subhead2">What Backflow Prevention Actually Does</h2>
 <p class="leadtext-full">A backflow preventer stops contaminated water from being pulled backward into the clean municipal supply, a real public health safeguard, not a bureaucratic formality. Skipping required testing doesn't just risk a compliance issue, it risks the actual failure mode the device exists to prevent.</p>

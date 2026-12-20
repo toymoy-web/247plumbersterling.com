@@ -186,6 +186,24 @@ p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
 @media (max-width: 570px) { .body-dispatch .body-dispatch-call { flex:1 1 100%; } }
 </style>
 <style id="batch9-layout-readback">.service-hero-early-call{display:none}@media(max-width:600px){.service-hero-early-call{display:block;margin:.55rem 0 .7rem}.service-hero-early-call a{display:inline-flex;align-items:center;min-height:44px;max-width:100%;box-sizing:border-box;padding:.5rem .9rem;border:2px solid white;border-radius:.5rem;background:#283946;color:white;font-weight:750;line-height:1.25;text-decoration:none}}@media(max-width:960px){button.hamburger:has(.nav-menu-lines){min-width:44px;min-height:44px;color:#232b39;position:relative} button.hamburger .nav-menu-lines{display:block!important;width:24px;height:2px;border-radius:2px;background:currentColor;position:absolute;inset:50% auto auto 50%;transform:translate(-50%,-50%);box-shadow:0 -7px 0 currentColor,0 7px 0 currentColor} button.hamburger:has(.nav-menu-lines)::before,button.hamburger:has(.nav-menu-lines)::after{content:none!important}}</style>
+<style id="early-dispatch-local-spacing">
+[data-dispatch-tighten] { box-sizing:border-box; max-inline-size:100%; margin-block:clamp(1rem,1.65vw,1.4rem) !important; }
+[data-dispatch-attach] { margin-block-end:0 !important; }
+.content-main > [data-dispatch-tighten], .main-col > [data-dispatch-tighten] { margin-block:0 !important; }
+[data-dispatch-trim-previous] { padding-block-end:clamp(.8rem,1.18vw,1.05rem) !important; margin-block-end:0 !important; }
+[data-dispatch-trim-next] { padding-block-start:clamp(.8rem,1.18vw,1.05rem) !important; margin-block-start:0 !important; }
+[data-dispatch-trim-top] { margin-block-start:clamp(.5rem,.8vw,.8rem) !important; }
+[data-dispatch-trim-end] { margin-block-end:clamp(.5rem,.8vw,.8rem) !important; }
+[data-dispatch-accept] { padding-block-end:clamp(.85rem,1.2vw,1.05rem) !important; }
+[data-dispatch-receive] { padding-block-start:clamp(.85rem,1.2vw,1.05rem) !important; }
+[data-dispatch-solo] [data-dispatch-tighten] { margin-block:0 !important; }
+[data-dispatch-solo] + [data-dispatch-join="start"] { padding-block-start:clamp(1rem,1.6vw,1.35rem) !important; }
+[data-dispatch-edge="end"] { margin-block-end:0 !important; }
+[data-dispatch-edge="start"] { margin-block-start:0 !important; }
+[data-dispatch-join="end"] { padding-block-end:clamp(.25rem,.7vw,.55rem) !important; margin-block-end:0 !important; }
+[data-dispatch-join="start"] { padding-block-start:clamp(.25rem,.7vw,.55rem) !important; margin-block-start:0 !important; }
+[data-dispatch-solo] { padding-block:0 !important; margin-block:0 !important; }
+</style>
 </head>
 <body>
 <a class="skip-link" href="#maincontent">Skip to content</a>
@@ -239,8 +257,8 @@ p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
 </section>
 
 
-<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="service"><div class="body-dispatch-copy"><strong class="body-dispatch-label">Is the toilet running or leaking?</strong><p class="body-dispatch-text">Say whether the problem is inside the tank, at the base or when you flush.</p></div><a class="body-dispatch-call" href="tel:+17039120567">Call (703) 912-0567</a></section>
-<section class="leadsmart-intake" id="leadsmart-intake-t1" aria-labelledby="leadsmart-intake-t1-title">
+<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="service" data-dispatch-tighten data-dispatch-trim-end><div class="body-dispatch-copy"><strong class="body-dispatch-label">Is the toilet running or leaking?</strong><p class="body-dispatch-text">Say whether the problem is inside the tank, at the base or when you flush.</p></div><a class="body-dispatch-call" href="tel:+17039120567">Call (703) 912-0567</a></section>
+<section class="leadsmart-intake" id="leadsmart-intake-t1" aria-labelledby="leadsmart-intake-t1-title" data-dispatch-edge="start" data-dispatch-join="start">
 <h2 id="leadsmart-intake-t1-title">Toilet, wall-hung and bidet installation</h2>
 <p>For a toilet installation or replacement, say if the job is a standard fixture, a wall-mounted toilet, a smart toilet or a bidet seat. Tell us whether existing connections will stay and whether any new seat needs power. Fixture fit, wall support and the available connections change the job.</p>
 <p>TOTO, Kohler and American Standard are examples of complete toilet brands. If you are fitting only a bidet seat, Brondell is another example to mention. Tell us whether you are changing the whole toilet or adding a seat.</p>
