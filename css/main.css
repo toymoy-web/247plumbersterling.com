@@ -268,3 +268,12 @@ main .sec .twocol>div>p,main .sec .twocol>div>.leadtext-full{max-width:72ch}
 .resbox .res p{font-size:.95rem;line-height:1.55;margin:0}
 .resbox .resnote{font-size:.9rem;opacity:.85}
 @media(max-width:768px){.resbox .resgrid{grid-template-columns:1fr}}
+
+/* np: comparison tables on the problem pages */
+table.np-fit{width:100%;border-collapse:collapse;margin:16px 0 22px;font-size:15px;line-height:1.5;background:#fff}
+table.np-fit th,table.np-fit td{border:1px solid var(--line);padding:10px 12px;text-align:left;vertical-align:top}
+table.np-fit thead th{background:var(--soft);color:var(--ink);font-family:'Manrope',sans-serif;font-weight:700}
+table.np-fit td{color:var(--gray)}
+
+/* keep tables on the problem pages inside the screen on phones */
+@media (max-width:768px){table.np-fit{min-width:0 !important;width:100% !important;table-layout:auto}table.np-fit th,table.np-fit td{overflow-wrap:anywhere;word-break:normal}}
